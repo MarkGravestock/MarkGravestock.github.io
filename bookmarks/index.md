@@ -36,6 +36,16 @@ title: Bookmarks
 
 A collection of useful links I've found to articles on the web.
 
+## December 2026
+
+<div class="bookmark">
+  <div class="bookmark-title"><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25">Pretraining Data Can Play a Large Role in Misalignment</a></div>
+  <div class="bookmark-tags"><span class="tag">#ai</span> <span class="tag">#llm</span></div>
+  <div class="bookmark-meta">alignment.anthropic.com · 10 December</div>
+</div>
+
+---
+
 ## November 2026
 
 <div class="bookmark">
