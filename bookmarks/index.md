@@ -39,6 +39,24 @@ A collection of useful links I've found to articles on the web.
 ## December 2026
 
 <div class="bookmark">
+  <div class="bookmark-title"><a href="https://www.architecture-weekly.com/p/spec-driven-development-google-antigravity">Spec-Driven Development, Google Antigravity and Outbox pattern walk into a bar</a></div>
+  <div class="bookmark-tags"><span class="tag">#events</span> <span class="tag">#ai-code</span></div>
+  <div class="bookmark-meta">architecture-weekly.com · 26 December</div>
+</div>
+
+<div class="bookmark">
+  <div class="bookmark-title"><a href="https://speakerdeck.com/charity/cto-craft-con-keynote-observability-is-due-for-a-version-change-are-you-ready-for-it?slide=44">CTO Craft Con Keynote: Observability is due for a version change: are you ready for it?</a></div>
+  <div class="bookmark-tags"><span class="tag">#o11y</span></div>
+  <div class="bookmark-meta">speakerdeck.com · 26 December</div>
+</div>
+
+<div class="bookmark">
+  <div class="bookmark-title"><a href="https://isburmistrov.substack.com/p/all-you-need-is-wide-events-not-metrics">All you need is Wide Events, not “Metrics, Logs and Traces”</a></div>
+  <div class="bookmark-tags"><span class="tag">#o11y</span></div>
+  <div class="bookmark-meta">isburmistrov.substack.com · 26 December</div>
+</div>
+
+<div class="bookmark">
   <div class="bookmark-title"><a href="https://arxiv.org/pdf/2305.15778">2305.15778</a></div>
   <div class="bookmark-meta">arxiv.org · 25 December</div>
 </div>
